@@ -1,15 +1,20 @@
 # APEC IIED website
 
 Site for the APEC Institute of Innovation & Education Development:
-https://www.apeciied.org. Being ported from Wix to Jekyll 4 + Tailwind CSS v4
-(vanilla JavaScript where interaction calls for it), deployed by Netlify from
-`master`. The codebase starts from the galearii/jekyll-tailwind starter
-template; the pages are not ported yet.
+https://www.apeciied.org. Jekyll 4 + Tailwind CSS v4 (vanilla JavaScript where
+interaction calls for it), deployed by Netlify from `master`. The codebase
+starts from the galearii/jekyll-tailwind starter template.
 
 Started from galearii/jekyll-tailwind@074e5563a609a6be7fc957a5a6f00db258785865 on 2026-11-23.
 
-The port is being planned as a wayfinder map in this repo's issues (label
-`wayfinder:map`).
+- **Domain:** `apeciied.org` is registered at Gandi. Its DNS is Netlify DNS,
+  so records are changed in Netlify, not at Gandi. `www.apeciied.org` is the
+  primary address, and the bare domain 301s to it.
+- **History:** the site was ported from Wix in November 2026. The decisions are
+  in the closed issue "Spec: port apeciied.org to a Jekyll/Tailwind site on
+  Netlify" and the tickets it links. The original Wix content (text, images,
+  PDFs) is on the tag `wix-snapshot-2026-11-23`. The old Wix DNS zone is on the
+  branch `backup/wix-dns-2026-11-23`. Neither is merged.
 
 ## Build and run
 
