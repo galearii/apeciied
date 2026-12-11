@@ -37,15 +37,15 @@ test("_redirects is published with 14 301s from Wix PDF paths to PDFs in the bui
   assert.equal(new Set(lines.map((l) => l.split(/\s+/)[1])).size, 14, "each PDF once");
 });
 
-test("the page features issue 14, then lists 13 down to 1", () => {
+test("the page features issue 15, then lists 14 down to 1", () => {
   const headings = [...page().matchAll(/<h[23][^>]*>Newsletter (\d+)<\/h[23]>/g)].map((m) => Number(m[1]));
-  assert.deepEqual(headings, [14, 13, 12, 11, 10, 9, 8, 7, 6, 5, 4, 3, 2, 1]);
+  assert.deepEqual(headings, [15, 14, 13, 12, 11, 10, 9, 8, 7, 6, 5, 4, 3, 2, 1]);
   assert.match(page(), /Latest issue/);
 });
 
 test("each download link reads Download (PDF, n MB) with the PDF's rounded size", () => {
   const links = [...page().matchAll(/<a href="([^"]+\.pdf)"[^>]*>([^<]*)<\/a>/g)];
-  assert.equal(links.length, 14);
+  assert.equal(links.length, 15);
   for (const [, href, text] of links) {
     const mb = Math.round(statSync(join(site, href)).size / 1e6);
     assert.equal(text, `Download (PDF, ${mb} MB)`, href);
