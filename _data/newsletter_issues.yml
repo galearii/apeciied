@@ -2,6 +2,14 @@
 # Newsletters page sorts by number, newest first, and features the highest.
 # `size_mb` is the PDF's size in decimal MB, rounded, for its download link.
 # Files live in assets/newsletters/, named with the two-digit number.
+- number: 15
+  topics:
+    - "Empowering Women Across the Asia-Pacific: Chinese Taipei’s Engagement with APEC"
+    - "Fruitful Results: 2026 APEC Youth Engagement Workshop"
+    - "Upcoming Events: 2027 APEC Youth Engagement Workshop and Next-Gen STEM Education Forum"
+  cover: /assets/newsletters/APEC-IIED-Newsletter-15.jpg
+  pdf: /assets/newsletters/APEC-IIED-Newsletter-15.pdf
+  size_mb: 3
 - number: 14
   topics:
     - "2026 APEC Youth Engagement Workshop: Connectivity and Partnerships for Openness, Innovation, and Cooperation"
